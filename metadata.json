@@ -1,0 +1,8 @@
+{
+  "name": "Skill Gap Analyzer",
+  "description": "AI-powered career assistant that analyzes resumes against job descriptions to identify skill gaps and provide personalized learning roadmaps.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
